@@ -4,7 +4,7 @@ Repository ini berisi *source code* Google Colab (Python) yang berfungsi sebagai
 
 ## 🔗 Arsitektur Sistem (Frontend & Backend)
 Sistem ini dibangun dengan arsitektur modular yang memisahkan antarmuka pengguna dengan mesin logika:
-- **Frontend (UI/UX Website):** Tampilan dashboard prototipe dapat diakses dan dioperasikan secara *live* melalui tautan berikut: [Es Teh Pintar - Lovable App](https://es-the.lovable.app/)
+- **Frontend (UI/UX Website):** Tampilan dashboard prototipe dapat diakses dan dioperasikan secara *live* melalui tautan berikut: (https://es-the.lovable.app/)
 - **Backend (AI & Logic):** Berada di dalam repository ini. Skrip Python ini bertugas menarik data mentah, melakukan *Data Sanitization*, menjalankan peramalan tren menggunakan algoritma WMA, dan mengonversinya menjadi instruksi belanja *Bill of Materials* (BOM).
 
 ## 🧪 Pengujian Sistem (Modul 12: Testing & Robustness)
