@@ -1,6 +1,6 @@
 # AI Backend Engine - Prediksi Inventory UMKM Es Teh
 
-Repository ini berisi *source code* Google Colab (Python) yang berfungsi sebagai mesin komputasi (Backend/AI) untuk Capstone Project **" Implementasi Algoritma WMA untuk Prediksi Permintaan dan Optimasi Inventory pada UMKM Es Teh**.
+Repository ini berisi *source code* Google Colab (Python) yang berfungsi sebagai mesin komputasi (Backend/AI) untuk Capstone Project **Implementasi Algoritma WMA untuk Prediksi Permintaan dan Optimasi Inventory pada UMKM Es Teh**.
 
 ## 🔗 Arsitektur Sistem (Frontend & Backend)
 Sistem ini dibangun dengan arsitektur modular yang memisahkan antarmuka pengguna dengan mesin logika:
